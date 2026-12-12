@@ -1,4 +1,4 @@
-# Ibrahim Kaan Turkmen
+# İbrahim Kaan Türkmen
 
 Energy Systems Engineer with a focus on power electronics, analog circuit design and electronic hardware development.
 
