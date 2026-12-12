@@ -27,8 +27,7 @@ Revision B incorporates a revised current-sensing network based on a comparison 
 
 [<img src="https://raw.githubusercontent.com/kaanturkmenn/LM5088-Buck-Converter/main/docs/assembly.png" width="520" alt="Buck converter PCB">](https://github.com/kaanturkmenn/LM5088-Buck-Converter)
 
-### Analog Temperature-Controlled Fan Driver
-
+### [Analog Temperature-Controlled Fan Driver](https://github.com/kaanturkmenn/LM393-Analog-Fan-Controller)
 12 V fan controller based on an NTC thermistor, LM393 comparator and N-channel MOSFET.
 
 The design includes nodal analysis, adjustable temperature thresholds, positive feedback, hysteresis, transient analysis, component tolerance analysis and PCB layout.
