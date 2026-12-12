@@ -1,112 +1,25 @@
-﻿# İbrahim Kaan Türkmen
+# İbrahim Kaan Türkmen
 
-### Energy Systems Engineer | Power Electronics & Electronic Hardware Design
+I'm based in Istanbul and studied Energy Systems Engineering at Yalova University. My main interest is power electronics, particularly rectifiers, inverters, DC–DC converters and motor drives. I like working out where a circuit loses power and how those losses affect component selection and cooling.
 
-Istanbul, Türkiye
+[Engineering portfolio (PDF)](docs/Ibrahim_Kaan_Turkmen_Portfolio.pdf)
 
----
+## [10 W buck converter](https://github.com/kaanturkmenn/LM5088-Buck-Converter)
 
-## About Me
+At 12 V, a 30 mΩ shunt seemed to leave enough room for a 2 A load. At 14 V, with the inductance and switching frequency near their lower limits, the calculated current limit fell below the peak current. I compared two shunts across 1,024 combinations of operating conditions and component tolerances and chose 25 mΩ for the second revision.
 
-I am an Energy Systems Engineer with a strong interest in power electronics,
-analog circuit design and PCB development.
+[<img src="https://raw.githubusercontent.com/kaanturkmenn/LM5088-Buck-Converter/main/docs/assembly.png" width="520" alt="KiCad rendering of the LM5088-2 board">](https://github.com/kaanturkmenn/LM5088-Buck-Converter)
 
-My engineering approach combines mathematical modeling, analytical
-calculations, numerical simulations and practical hardware design.
+## Temperature-controlled fan driver
 
-My academic and industrial experience includes TÜBİTAK-supported research,
-R&D internships at Aygaz and computational fluid dynamics applications.
+The question here was how to keep a 12 V fan from switching on and off repeatedly around 40 °C. I used a 10 kΩ NTC thermistor and an LM393 comparator with positive feedback. For the revised potentiometer setting, my calculations put the switching points at 39.99 °C on heating and 39.17 °C on cooling.
 
----
+<img src="docs/Fan_Controller.png" width="450" alt="KiCad rendering of the analog fan controller">
 
-## Engineering Expertise
+Both boards are KiCad designs. The figures above come from calculations and simulations. I haven't tested the boards on the bench.
 
-| Field | Areas of Interest |
-|---|---|
-| Power Electronics | DC-DC Converters, PWM, Semiconductor Devices |
-| Analog Electronics | Comparators, MOSFETs, Sensors, Filters |
-| PCB Design | Schematic Capture, Component Selection, PCB Layout |
-| Control Systems | Feedback Control, Stability Analysis |
-| Thermal Engineering | Heat Transfer, Thermal Management |
-| Computational Engineering | CFD, Numerical Modeling |
+## Research and industry experience
 
----
+As a TÜBİTAK 1505 scholarship holder, I worked on CFD models of syngas flow through porous media for a dimethyl ether synthesis project. At Aygaz, I modeled an LPG leak and worked on technical drawings, dimensional tolerances and bills of materials.
 
-## Engineering Software & Tools
-
-![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-- MATLAB & Simulink
-- ANSYS Fluent & SpaceClaim
-- AutoCAD
-- Proteus
-
----
-
-## Featured Engineering Projects
-
-### 01 — DC-DC Buck Converter
-
-**12 V to 5 V | 2 A | 10 W | LM5088-2**
-
-- Analytical power stage design
-- Semiconductor and passive component selection
-- Switching and conduction loss calculations
-- Feedback compensation analysis
-- Monte Carlo analysis with 50,000 samples
-- Two-layer PCB design using KiCad
-- Estimated efficiency of 91.1%
-
-**Status:** PCB design completed. Hardware validation pending.
-
-### 02 — Temperature-Controlled Fan Driver
-
-**12 V | LM393 | NTC Thermistor | MOSFET**
-
-- Temperature-dependent switching circuit
-- Nodal analysis using Kirchhoff's laws
-- Comparator threshold calculations
-- MOSFET switching stage
-- Schematic and PCB design using KiCad
-
-**Status:** Schematic and PCB design completed.
-
----
-
-## Research & Industrial Experience
-
-### TÜBİTAK 1505 — Research Scholarship Holder
-
-- Computational fluid dynamics
-- Porous media modeling
-- Syngas and DME research applications
-- Mesh generation and convergence analysis
-
-### Aygaz — Engineering Internships
-
-- Research and development
-- LPG leakage simulation
-- Technical drawing and dimensional tolerancing
-- Bill of Materials (BOM) preparation
-- Quality control and dimensional inspection
-
----
-
-## Education
-
-**Yalova University**
-
-B.Sc. in Energy Systems Engineering
-
----
-
-## Current Learning Focus
-
-- Advanced power electronics
-- Switch-mode power supplies
-- Analog circuit analysis
-- Embedded systems
-- PCB design optimization
+I use KiCad for circuit and PCB design, Python and MATLAB/Simulink for analysis, and ANSYS Fluent, SpaceClaim and AutoCAD for flow studies and mechanical drawings.
