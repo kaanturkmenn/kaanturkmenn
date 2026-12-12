@@ -1,60 +1,34 @@
 # İbrahim Kaan Türkmen
 
-Energy Systems Engineer with a focus on power electronics, analog circuit design and electronic hardware development.
+## Power Electronics and Hardware Design
 
-My main interests include power conversion, semiconductor switching, control systems, circuit modeling and PCB design.
+I studied Energy Systems Engineering at Yalova University. My main interests are power electronics and hardware design. I like to start with the circuit equations, then see how component choices and PCB layout affect losses, temperature and control.
 
-[Engineering Portfolio (PDF)](docs/Ibrahim_Kaan_Turkmen_Portfolio.pdf)
+[Engineering portfolio (PDF)](docs/Ibrahim_Kaan_Turkmen_Portfolio.pdf)
 
-## Technical Interests
+## Research and industry experience
 
-- Power electronics: AC-DC, DC-DC, DC-AC and AC-AC conversion
-- Rectifiers, inverters, switching power supplies and motor drives
-- Analog circuits and semiconductor devices
-- Feedback control and dynamic system modeling
-- PCB design, EMI/EMC and thermal management
-- Circuit simulation and numerical analysis
+As a TÜBİTAK 1505 scholarship holder, I worked on CFD models of syngas flow through porous media for a dimethyl ether synthesis project. At Aygaz, I modeled an LPG leak and worked on technical drawings, dimensional tolerances and bills of materials.
 
-## Engineering Projects
+I use KiCad for circuit and PCB design, Python and MATLAB/Simulink for analysis, and ANSYS Fluent, SpaceClaim and AutoCAD for flow studies and mechanical drawings.
 
-### [10 W Buck Converter](https://github.com/kaanturkmenn/LM5088-Buck-Converter)
 
-12 V to 5 V, 2 A non-synchronous buck converter based on the LM5088-2 controller.
+## Selected projects
 
-The design includes power-stage calculations, current-mode control, compensation, switching analysis, loss estimation, component tolerance analysis and a two-layer PCB.
+### [Temperature-controlled fan driver](https://github.com/kaanturkmenn/LM393-Analog-Fan-Controller/tree/main/RevJ)
 
-Revision B incorporates a revised current-sensing network based on a comparison of 1,024 operating and tolerance combinations.
+**September 2026** · LM393 · Rev J
 
-[<img src="https://raw.githubusercontent.com/kaanturkmenn/LM5088-Buck-Converter/main/docs/assembly.png" width="520" alt="Buck converter PCB">](https://github.com/kaanturkmenn/LM5088-Buck-Converter)
+I used positive feedback to keep the fan running as the sensor cools through 40 °C. The model gives 39.99 °C on heating and 39.17 °C on cooling. In Rev J, the second comparator detects a broken sensor lead and commands the fan on.
 
-### [Analog Temperature-Controlled Fan Driver](https://github.com/kaanturkmenn/LM393-Analog-Fan-Controller)
-12 V fan controller based on an NTC thermistor, LM393 comparator and N-channel MOSFET.
+<img src="docs/Fan_Controller.png" width="450" alt="LM393 fan controller in KiCad">
 
-The design includes nodal analysis, adjustable temperature thresholds, positive feedback, hysteresis, transient analysis, component tolerance analysis and PCB layout.
+[Design paper](docs/LM393_RevJ.pdf)
 
-Calculated switching thresholds: 39.99 °C on heating and 39.17 °C on cooling.
+### [10 W buck converter](https://github.com/kaanturkmenn/LM5088-Buck-Converter)
 
-<img src="docs/Fan_Controller.png" width="450" alt="Analog fan controller PCB">
+**December 2026** · LM5088-2 · Rev B
 
-## Research and Industry Experience
+I compared two shunts at 1,024 operating and component tolerance combinations. The 30 mΩ shunt fell short at full load in 256 cases. With 25 mΩ, the model showed enough headroom in every case, at the cost of a higher potential fault current.
 
-**TUBITAK 1505 Research Project**
-
-CFD modeling of syngas flow through porous media for dimethyl ether synthesis.
-
-**Aygaz**
-
-LPG dispersion analysis, technical drawings, dimensional tolerances and bills of materials.
-
-## Engineering Software
-
-| Area | Software |
-|---|---|
-| Electronic Design | KiCad, Proteus |
-| Numerical Analysis | MATLAB, Simulink, Python, Excel |
-| CFD and Thermal Analysis | ANSYS Fluent, SpaceClaim |
-| Mechanical Design | AutoCAD |
-
-## Education
-
-B.Sc. in Energy Systems Engineering - Yalova University
+![LM5088 assembly](https://raw.githubusercontent.com/kaanturkmenn/LM5088-Buck-Converter/main/docs/assembly.png)
